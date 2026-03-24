@@ -1,1 +1,1 @@
-# courseranvk
+Simple interest calculator
